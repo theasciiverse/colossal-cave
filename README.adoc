@@ -1,4 +1,9 @@
 = README for Open Adventure =
+
+image::https://asciiverse.sh/img/logo.png[Asciiverse: where text comes alive,396,link=https://asciiverse.sh,align=center]
+
+NOTE: Part of https://asciiverse.sh[Asciiverse], a free collection of over 400 terminal games and programs, old and new, installed and launched by one small client, https://asciiverse.sh/get-av.html[av]. To play this one: `av install colossal-cave`
+
 // SPDX-FileCopyrightText: (C) Eric S. Raymond <esr@thyrsus.com>
 // SPDX-License-Identifier: CC-BY-4.0
 
