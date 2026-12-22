@@ -52,3 +52,13 @@ encouragement for this release".
 - The man page (`advent.6`, made from `advent.adoc` by asciidoctor); the
   system packages carry `advent.adoc` itself instead.
 - `cheat`, upstream's save-file editor for its test suite.
+
+## Windows ARM64
+
+- v1.22-av.2 adds a native Windows ARM64 build (aarch64-pc-windows-gnu):
+  `asciiverse/build-windows.sh` takes `HOST=aarch64-w64-mingw32`, builds
+  with llvm-mingw 20261202 (pinned by sha256, mounted into the Debian
+  container) and links MSYS2's clangarm64 WinEditLine 2.208 (pinned by
+  sha256). No source change.
+- macOS archives in v1.22-av.2 are carried over unchanged from v1.22-av.1
+  (Mac runners oversubscribed; no Mac-side change).
